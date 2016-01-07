@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 #
-# Mlimengu Mailer documentation build configuration file, created by
-# sphinx-quickstart on Thu Jan  7 20:18:27 2016.
+# MLGBook documentation build configuration file, created by
+# sphinx-quickstart on Thu Jan  7 20:33:06 2016.
 #
 # This file is execfile()d with the current directory set to its
 # containing dir.
@@ -29,13 +29,7 @@ import shlex
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
-extensions = [
-    'sphinx.ext.autodoc',
-    'sphinx.ext.doctest',
-    'sphinx.ext.intersphinx',
-    'sphinx.ext.todo',
-    'sphinx.ext.coverage',
-]
+extensions = []
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -52,9 +46,9 @@ source_suffix = '.rst'
 master_doc = 'index'
 
 # General information about the project.
-project = u'Mlimengu Mailer'
-copyright = u'2016, M. A. Djae'
-author = u'M. A. Djae'
+project = u'MLGBook'
+copyright = u'2016, Mohamed'
+author = u'Mohamed'
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
@@ -80,7 +74,7 @@ language = None
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
-exclude_patterns = []
+exclude_patterns = ['_build']
 
 # The reST default role (used for this markup: `text`) to use for all
 # documents.
@@ -107,7 +101,7 @@ pygments_style = 'sphinx'
 #keep_warnings = False
 
 # If true, `todo` and `todoList` produce output, else they produce nothing.
-todo_include_todos = True
+todo_include_todos = False
 
 
 # -- Options for HTML output ----------------------------------------------
@@ -206,7 +200,7 @@ html_static_path = ['_static']
 #html_search_scorer = 'scorer.js'
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = 'MlimenguMailerdoc'
+htmlhelp_basename = 'MLGBookdoc'
 
 # -- Options for LaTeX output ---------------------------------------------
 
@@ -228,8 +222,8 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-  (master_doc, 'MlimenguMailer.tex', u'Mlimengu Mailer Documentation',
-   u'M. A. Djae', 'manual'),
+  (master_doc, 'MLGBook.tex', u'MLGBook Documentation',
+   u'Mohamed', 'manual'),
 ]
 
 # The name of an image file (relative to this directory) to place at the top of
@@ -258,7 +252,7 @@ latex_documents = [
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
 man_pages = [
-    (master_doc, 'mlimengumailer', u'Mlimengu Mailer Documentation',
+    (master_doc, 'mlgbook', u'MLGBook Documentation',
      [author], 1)
 ]
 
@@ -272,8 +266,8 @@ man_pages = [
 # (source start file, target name, title, author,
 #  dir menu entry, description, category)
 texinfo_documents = [
-  (master_doc, 'MlimenguMailer', u'Mlimengu Mailer Documentation',
-   author, 'MlimenguMailer', 'One line description of project.',
+  (master_doc, 'MLGBook', u'MLGBook Documentation',
+   author, 'MLGBook', 'One line description of project.',
    'Miscellaneous'),
 ]
 
@@ -358,7 +352,3 @@ epub_exclude_files = ['search.html']
 
 # If false, no index is generated.
 #epub_use_index = True
-
-
-# Example configuration for intersphinx: refer to the Python standard library.
-intersphinx_mapping = {'https://docs.python.org/': None}
